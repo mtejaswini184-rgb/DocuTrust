@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+jinja2
+python-multipart
+pymongo
+pypdf
+langchain
+langchain-community
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+ollama
+python-dotenv

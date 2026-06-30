@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>DocTrust AI Chat</title>
+
+    <link rel="stylesheet" href="/static/css/chat.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>🤖 DocTrust AI</h1>
+
+        <p>Your document is ready. Ask anything about it.</p>
+
+    </div>
+
+    <div class="status">
+
+        ✅ Document processed successfully!
+
+    </div>
+
+    <div class="chat-box" id="chatBox">
+
+        <div class="bot-message">
+
+            Hello 👋<br><br>
+
+            I have analyzed your uploaded PDF.
+
+            Ask me anything about the document.
+
+        </div>
+
+    </div>
+
+    <form id="chatForm">
+
+        <input
+            type="text"
+            id="question"
+            placeholder="Ask a question..."
+            autocomplete="off"
+            required
+        >
+
+        <button type="submit">
+
+            Ask AI
+
+        </button>
+
+    </form>
+
+</div>
+
+<script src="/static/js/chat.js"></script>
+
+</body>
+
+</html>
